@@ -1,0 +1,31 @@
+[gd_scene format=4 uid="uid://ce04cpgx715f5"]
+
+[ext_resource type="Texture2D" uid="uid://vagankohepc" path="res://icon.svg" id="1_hn2sr"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hn2sr"]
+texture = ExtResource("1_hn2sr")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSet" id="TileSet_5ibnn"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+sources/2 = SubResource("TileSetAtlasSource_hn2sr")
+
+[node name="Terrain" type="Node2D" unique_id=1152774071]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=562077023]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0, 0, 0, 1)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1391019329]
+tile_map_data = PackedByteArray("AAAAAAQAAgAAAAAAAAABAAQAAgABAAAAAAACAAQAAgAAAAAAAAADAAQAAgABAAAAAAAEAAQAAgAAAAAAAAAFAAQAAgABAAAAAAAGAAQAAgAAAAAAAAAHAAQAAgABAAAAAAAIAAQAAgAAAAAAAAAJAAQAAgABAAAAAAAAAAUAAgAAAAEAAAABAAUAAgABAAEAAAACAAUAAgAAAAEAAAADAAUAAgABAAEAAAAEAAUAAgAAAAEAAAAFAAUAAgABAAEAAAAGAAUAAgAAAAEAAAAHAAUAAgABAAEAAAAIAAUAAgAAAAEAAAAJAAUAAgABAAEAAAD+/wMAAgAAAAAAAAD+/wQAAgAAAAEAAAD//wMAAgABAAAAAAD//wQAAgABAAEAAAAKAAMAAgAAAAAAAAAKAAQAAgAAAAEAAAALAAMAAgABAAAAAAALAAQAAgABAAEAAAA=")
+tile_set = SubResource("TileSet_5ibnn")

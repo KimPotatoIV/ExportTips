@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c38yagw8xtt1d"]
+
+[ext_resource type="Texture2D" uid="uid://vagankohepc" path="res://icon.svg" id="1_8afob"]
+[ext_resource type="Script" uid="uid://jf3owyxha41q" path="res://scenes/player/player.gd" id="1_dovo2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dovo2"]
+radius = 16.03122
+
+[node name="Player" type="CharacterBody2D" unique_id=1236322786]
+script = ExtResource("1_dovo2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1424575011]
+modulate = Color(1, 1, 0, 1)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_8afob")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1515938602]
+shape = SubResource("CircleShape2D_dovo2")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dq1ik1df2mjbh"]
+
+[ext_resource type="PackedScene" uid="uid://c38yagw8xtt1d" path="res://scenes/player/player.tscn" id="1_hyk8p"]
+[ext_resource type="PackedScene" uid="uid://ce04cpgx715f5" path="res://scenes/terrain/terrain.tscn" id="1_iuonh"]
+
+[node name="Main" type="Node2D" unique_id=419950999]
+
+[node name="Terrain" parent="." unique_id=1152774071 instance=ExtResource("1_iuonh")]
+
+[node name="Player" parent="." unique_id=1236322786 instance=ExtResource("1_hyk8p")]
+position = Vector2(320, 240)
